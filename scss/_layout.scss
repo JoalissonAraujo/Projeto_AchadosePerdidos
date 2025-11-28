@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: $gray-bg;
+    color: $text-color;
+}
+
+header {
+    background: $blue;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 800px;
+    border-radius: $radius;
+    box-shadow: $shadow;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: $blue;
+}
+
+.filters {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}

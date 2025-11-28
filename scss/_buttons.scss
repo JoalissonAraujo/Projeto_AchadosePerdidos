@@ -1,0 +1,25 @@
+button {
+    padding: 12px 20px;
+    border-radius: $input-radius;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: $yellow;
+    color: $blue;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.btn-secondary {
+    background: $blue;
+    color: white;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}

@@ -1,0 +1,14 @@
+// Imagem menor com zoom
+.item-card img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform $transition;
+    cursor: zoom-in;
+    margin: 0 auto;
+
+    &:hover {
+        transform: scale(1.15);
+    }
+}

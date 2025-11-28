@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Achados e Perdidos</title>
+  <link rel="stylesheet" href="styles.css">
+  <link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+  rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Achados e Perdidos</h1>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Cadastrar Item Encontrado</h2>
+      <form id="formItem" enctype="multipart/form-data">
+        <label>Nome do Encontrista:
+          <input type="text" name="finderName" required>
+        </label>
+
+        <label>Tipo do Item:
+          <select name="itemType" required>
+            <option value="eletronico">Eletrônico</option>
+            <option value="vestimentas">Vestimentas</option>
+            <option value="higiene">Higiene</option>
+            <option value="cosmeticos">Cosméticos</option>
+          </select>
+        </label>
+
+        <label>Descrição:
+          <textarea name="description" required></textarea>
+        </label>
+
+        <label>Foto do item:
+          <input type="file" name="image" accept="image/*">
+        </label>
+
+        <button type="submit" class="btn-primary">Cadastrar</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Filtrar Itens</h2>
+      <div class="filters">
+        <div>
+          <label>Tipo:</label>
+          <select id="filterType">
+            <option value="">Todos</option>
+            <option value="eletronico">Eletrônico</option>
+            <option value="vestimentas">Vestimentas</option>
+            <option value="higiene">Higiene</option>
+            <option value="cosmeticos">Cosméticos</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Ano:</label>
+          <select id="filterYear">
+            <option value="">Todos</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Mês:</label>
+          <select id="filterMonth">
+            <option value="">Todos</option>
+            <option value="1">Janeiro</option>
+            <option value="2">Fevereiro</option>
+            <option value="3">Março</option>
+            <option value="4">Abril</option>
+            <option value="5">Maio</option>
+            <option value="6">Junho</option>
+            <option value="7">Julho</option>
+            <option value="8">Agosto</option>
+            <option value="9">Setembro</option>
+            <option value="10">Outubro</option>
+            <option value="11">Novembro</option>
+            <option value="12">Dezembro</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Dia:</label>
+          <select id="filterDay">
+            <option value="">Todos</option>
+          </select>
+        </div>
+
+        <div style="align-self:flex-end">
+          <button id="btnListar" class="btn-secondary">Listar Itens</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Itens Encontrados</h2>
+      <div id="listaItens" class="lista">Carregando...</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
+  <script id="item-template" type="text/x-handlebars-template">
+  <div class="item-card">
+      {{#if imagePath}}
+          <img src="http://localhost:3000{{imagePath}}" class="img-click">
+      {{/if}}
+      <h3>{{itemType}}</h3>
+      <p><strong>Encontrado por:</strong> {{finderName}}</p>
+      <p><strong>Descrição:</strong> {{description}}</p>
+      <p class="small"><strong>Data:</strong> {{foundAt}}</p>
+  </div>
+</script>
+
+</body>
+</html>
