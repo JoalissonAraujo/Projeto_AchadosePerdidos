@@ -43,7 +43,7 @@ Banco de dados (MySQL ou PostgreSQL)
 Sequelize
 🔧 Instalação do Projeto
 1️⃣ Clone o repositório
-git clone https://github.com/seu-usuario/achados-e-perdidos.git
+git clone https://github.com/JoalissonAraujo/Projeto_AchadosePerdidos.git
 2️⃣ Entre na pasta do projeto
 cd achados-e-perdidos
 3️⃣ Instale as dependências
